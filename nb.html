@@ -3,304 +3,148 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Personvernerklæring — VictoryForm</title>
-  <meta name="description" content="Personvernerklæring for VictoryForm, en lokal trenings- og kostholdsapp for Android." />
-  <link rel="stylesheet" href="styles.css" />
+  <title>VictoryForm — Personvernerklæring (norsk) — VictoryForm</title>
+  <meta name="description" content="VictoryForm personvernerklæring" />
+    <meta name="theme-color" content="#0c0c0c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/fonts.css?v=a720" />
+  <link rel="stylesheet" href="vf-legal.css?v=a720" />
 </head>
 <body>
-  <a class="skip" href="#innhold">Hopp til innhold</a>
-  <main id="innhold" class="wrap">
-    <header>
-      <nav class="lang" aria-label="Språk">
-        <a href="nb.html" aria-current="page" hreflang="nb">Norsk</a>
-        <a href="en.html" hreflang="en">English</a>
-      </nav>
-      <p class="brand">VictoryForm</p>
-      <h1>Personvernerklæring</h1>
-      <p class="meta">Sist oppdatert: 2. desember 2026</p>
-      <p class="meta">Offentlig URL:
-        <a href="https://victoryform-app.github.io/victoryform-privacy/">https://victoryform-app.github.io/victoryform-privacy/</a>
-      </p>
-    </header>
-
-    <section class="card" aria-labelledby="h-controller">
-      <h2 id="h-controller">1. Behandlingsansvarlig</h2>
-      <p>
-        Behandlingsansvarlig er en privatperson:
-        Eman Inbumallan,
-        Norge.
-      </p>
-      <p>
-        Det er foreløpig ikke registrert selskap (AS) eller betalt organisasjonsform knyttet til appen.
-        Kontakt for personvern:
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>.
-      </p>
-      <p class="note">
-        Offentlig gateadresse er ikke påkrevd i denne erklæringen for nåværende oppsett.
-        Hvis det senere opprettes firma, oppdateres denne erklæringen med ny behandlingsansvarlig og kontakt.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-what">
-      <h2 id="h-what">2. Hva appen er</h2>
-      <p>
-        VictoryForm er en lokal trenings- og kostholdsapp for Android.
-        Du kan registrere trening, manuell kroppsvekt og mat, og ta krypterte sikkerhetskopier.
-        Hoveddelen av dataene lagres på enheten din. Appen krever ikke konto.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-active">
-      <h2 id="h-active">3. Hva som er aktivt nå</h2>
-      <p>I den vanlige appversjonen som beskrives her er følgende aktivt:</p>
-      <ul>
-        <li>Lokal treningslogging (økter, øvelser, sett, manuelle aktiviteter).</li>
-        <li>Manuell kroppsvekt med lokal historikk og graf.</li>
-        <li>Matdagbok, egne matvarer/oppskrifter og næringsstoffer lagret lokalt.</li>
-        <li>Søk/skanning via Open Food Facts (se avsnitt 8).</li>
-        <li>Kryptert lokal sikkerhetskopi (.avena) som du selv eksporterer og gjenoppretter.</li>
-        <li>Sletting / wipe av lokale data i appen.</li>
-        <li>Valgfri tilkobling til Health Connect for <strong>lesing av treningsøkter</strong>
-          (<code>READ_EXERCISE</code>) og <strong>manuell import</strong> av én valgt økt om gangen
-          (se avsnitt 5).</li>
-        <li>Valgfri <strong>skrittlesing</strong> via Health Connect (<code>READ_STEPS</code>) for å
-          vise dagens skrittaggregat i Fremgang etter ditt samtykke (se avsnitt 5). Tallene
-          lagres ikke permanent i denne versjonen.</li>
-        <li>Valgfri <strong>vektlesing</strong> via Health Connect (<code>READ_WEIGHT</code>) for å
-          vise nylige vektmålinger midlertidig i Fremgang etter ditt samtykke (se avsnitt 5).
-          HC-vekt lagres ikke automatisk i lokal vekthistorikk i denne versjonen.</li>
-      </ul>
-      <p>
-        Automatisk treningsimport er <strong>ikke</strong> aktivert i denne versjonen.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-data">
-      <h2 id="h-data">4. Hvilke data vi behandler</h2>
-      <div class="table-wrap" role="region" aria-label="Datakategorier" tabindex="0">
-        <table>
-          <thead>
-            <tr><th scope="col">Kategori</th><th scope="col">Eksempler</th><th scope="col">Lagring</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Profil</td>
-              <td>Navn (valgfritt), fødselsår, høyde, startvekt, mål, enheter</td>
-              <td>Lokalt på enheten</td>
-            </tr>
-            <tr>
-              <td>Trening</td>
-              <td>Økter, øvelser, sett, varighet, manuelle aktiviteter</td>
-              <td>Lokalt</td>
-            </tr>
-            <tr>
-              <td>Kroppsvekt</td>
-              <td>Manuelle registreringer og graf. Eventuell HC-vekt vises midlertidig og holdes
-                adskilt fra manuell historikk.</td>
-              <td>Manuell: lokalt. HC-vekt: midlertidig visning (ikke automatisk historikk)</td>
-            </tr>
-            <tr>
-              <td>Kosthold</td>
-              <td>Matdagbok, egne matvarer/oppskrifter, næringsstoffer</td>
-              <td>Lokalt</td>
-            </tr>
-            <tr>
-              <td>Health Connect (valgfritt)</td>
-              <td>Treningsøkter du velger å importere (tidspunkt, varighet, aktivitetstype,
-                eventuell distanse, kilde-app). Dagens skrittaggregat og nylige vektmålinger
-                vist midlertidig etter samtykke.</td>
-              <td>Lesing via Health Connect; importerte økter lagres lokalt; skritt/HC-vekt uten permanent lagring</td>
-            </tr>
-            <tr>
-              <td>Sikkerhetskopi</td>
-              <td>Kryptert eksportfil du selv lagrer eller deler</td>
-              <td>Fil du velger; midlertidige nøkler i sikker enhetslagring</td>
-            </tr>
-            <tr>
-              <td>Frivillig konto (når aktivert)</td>
-              <td>E-postadresse for engangskode (OTP); Auth-bruker-ID og session hos leverandør</td>
-              <td>Supabase Auth i EU (Frankfurt). Trening/mat/vekt lastes ikke opp ved innlogging alene</td>
-            </tr>
-          </tbody>
-        </table>
+  <a class="skip" href="#content">Hopp til innhold</a>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand-link" href="https://victoryform.app/nb.html">
+        <img src="assets/brand/logo-emblem.png" width="34" height="34" alt="" />
+        <span>VictoryForm</span>
+      </a>
+      <div class="nav-actions">
+        <nav class="lang-switch" aria-label="Language">
+          <a href="en.html" hreflang="en">English</a>
+          <a href="nb.html" hreflang="nb" aria-current="page">Norsk</a>
+        </nav>
+        <a class="btn btn-ghost" href="https://victoryform.app/nb.html">Hjem</a>
       </div>
-      <p class="note">
-        Android auto-backup er skrudd av. Soft-slettede oppføringer kan være skjult men fortsatt lagret
-        lokalt til de fjernes etter appens regler.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-hc">
-      <h2 id="h-hc">5. Health Connect</h2>
-      <p>Tilkobling er frivillig og krever ikke konto i VictoryForm.</p>
-
-      <h3>5.1 Status i vanlig app nå</h3>
-      <ul>
-        <li>Etter at du kobler til Health Connect kan VictoryForm be om
-          <strong>lesetilgang til treningsøkter</strong> (<code>READ_EXERCISE</code>).</li>
-        <li>«Se tilgjengelige økter» viser midlertidig hvilke økter som finnes. Ingenting lagres
-          bare fordi du blar i listen.</li>
-        <li>Du velger selv hvilken økt som skal importeres. Appen importerer
-          <strong>én</strong> økt per bekreftet handling — ikke flere samtidig.</li>
-        <li>Import skjer først etter din aktive bekreftelse.</li>
-        <li>Når en økt importeres, lagres følgende lokalt i treningshistorikken:
-          aktivitetstype (evt. din klassifisering), starttidspunkt, varighet,
-          eventuell distanse, at kilden er Health Connect-import, en ekstern identifikator
-          for deduplisering, og eventuelt pakkenavn for kilde-appen (f.eks. treningsappen
-          økten kommer fra). Appen finner ikke opp sett/reps, og ber ikke om puls eller GPS-rute.</li>
-        <li>Samme økt importeres ikke på nytt som duplikat (dedup via ekstern identifikator).</li>
-        <li>Etter eksplisitt skritt-tilkobling kan VictoryForm be om
-          <strong>lesetilgang til skritt</strong> (<code>READ_STEPS</code>). Appen leser
-          dagens aggregat via Health Connect (<code>COUNT_TOTAL</code> / tilsvarende
-          plattformaggregat) for å unngå dobbelttelling fra flere kilder. Skrittene
-          vises i Fremgang og i midlertidig minne; de lagres <strong>ikke</strong> permanent
-          i lokal historikk, backup eller sky i denne versjonen.</li>
-        <li>Automatisk oppfriskning av skritt ved appstart/resume skjer bare etter at du har
-          koblet til skritt; manglende tillatelse stopper lesing uten å åpne ny dialog.</li>
-        <li>Etter eksplisitt vekt-tilkobling kan VictoryForm be om
-          <strong>lesetilgang til kroppsvekt</strong> (<code>READ_WEIGHT</code>). Appen leser
-          nylige målinger (inntil ca. 30 dager) via Health Connect og viser dem midlertidig
-          i Fremgang. HC-vekt holdes adskilt fra manuell vekthistorikk og lagres
-          <strong>ikke</strong> automatisk lokalt, i backup eller sky i denne versjonen.</li>
-        <li>Automatisk oppfriskning av HC-vekt ved appstart/resume skjer bare etter at du har
-          koblet til vekt; manglende tillatelse eller tom periode stopper lesing uten å åpne
-          ny dialog, og overskriver ikke manuelle registreringer.</li>
-        <li>Når skritt og vekt er aktivert, deklarerer prod-manifestet <code>READ_EXERCISE</code>,
-          <code>READ_STEPS</code> og <code>READ_WEIGHT</code> — ikke flere HC-tillatelser.</li>
-        <li>Appen ber ikke om skrivetilgang til Health Connect og ber ikke om
-          <code>ACTIVITY_RECOGNITION</code>.</li>
-      </ul>
-
-      <h3>5.2 Ikke aktivert ennå</h3>
-      <ul>
-        <li><strong>Automatisk lagring av HC-vekt</strong> i lokal vekthistorikk (persist/import) —
-          ikke aktiv; manuell vektregistrering fungerer som før.</li>
-        <li><strong>Automatisk treningsimport</strong> (uten ditt valg/bekreftelse) — ikke aktiv.</li>
-      </ul>
-      <p>
-        Du kan koble fra i appen og/eller trekke tilbake tillatelser i systemets Health Connect-innstillinger.
-        Da stopper ny lesing. Data du allerede har lagret lokalt slettes ikke automatisk ved frakobling.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-backup">
-      <h2 id="h-backup">6. Lokal lagring, backup og sletting</h2>
-      <ul>
-        <li>Vanlig appdata lagres lokalt på enheten.</li>
-        <li>Du kan eksportere en kryptert sikkerhetskopi og gjenopprette den.</li>
-        <li>Du kan slette lokale data via appens slettefunksjon.</li>
-        <li>Sikkerhetskopier du har lagret utenfor appen styres av deg.</li>
-      </ul>
-    </section>
-
-    <section class="card" aria-labelledby="h-account">
-      <h2 id="h-account">7. Konto, sky og betalte tjenester</h2>
-      <p>
-        VictoryForm krever <strong>ikke</strong> konto. Du kan bruke trening, mat, vekt og lokal
-        <code>.avena</code>-backup uten å registrere deg.
-      </p>
-      <p>
-        Når frivillig konto er aktivert (først i separat QA-testbygging, senere eventuelt i vanlig app):
-      </p>
-      <ul>
-        <li>Innlogging skjer med <strong>e-post og engangskode</strong> (OTP), ikke passord lagret i appen.</li>
-        <li>E-postadressen behandles av <strong>Supabase Auth</strong> i EU-region Frankfurt for å sende
-          og verifisere koden, og for å vedlikeholde session.</li>
-        <li>Innlogging og utlogging <strong>sletter ikke</strong> lokale trenings-, mat-, vekt- eller profildata.</li>
-        <li>Innlogging <strong>laster ikke automatisk opp</strong> gjestedata til sky. Synkronisering skjer
-          først etter en egen, eksplisitt «ta med lokale data»-handling (når den funksjonen er aktivert).</li>
-        <li>Kryptert lokal <code>.avena</code>-backup forblir uavhengig av konto.</li>
-      </ul>
-      <p>
-        Premium-abonnement og betalte nettjenester er <strong>ikke</strong> aktive i denne erklæringen.
-        Sky-speil av treningsdata er ikke aktivert i den vanlige appversjonen beskrevet her.
-      </p>
-      <h3>7.1 Be om sletting av serverkonto</h3>
-      <p>
-        Hvis du har en frivillig serverkonto, kan du be om sletting av innloggingsidentiteten
-        uten at appen er installert. Se
-        <a href="delete-account-nb.html">Be om sletting av konto</a>
-        eller send e-post til
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>
-        med emne «Account deletion request».
-      </p>
-      <ul>
-        <li>En e-postforespørsel alene autoriserer ikke sletting; eierskap verifiseres først.</li>
-        <li>Behandling er manuell etter verifisering — ikke automatisk eller øyeblikkelig ved mottak.</li>
-        <li>Serversletting fjerner innlogging. Lokale trenings-/mat-/vektdata og eksporterte <code>.avena</code>-backups slettes ikke automatisk.</li>
-        <li>Enkelte revisjons- og forbruksposter kan beholdes for integritet og misbruksbegrensning.</li>
-        <li>Sletting av konto inne i appen er ikke lovet som alltid tilgjengelig i vanlig app; e-postforespørselen er den offentlige veien beskrevet her.</li>
-      </ul>
-    </section>
-
-    <section class="card" aria-labelledby="h-third">
-      <h2 id="h-third">8. Overføring til servere og tredjeparter</h2>
-      <p>
-        Trenings-, vekt- og matdagbokdata sendes ikke til egne VictoryForm-servere i den aktive
-        funksjonaliteten beskrevet her.
-      </p>
-      <p><strong>Open Food Facts (når du søker eller skanner):</strong></p>
-      <ul>
-        <li>Strekkodesøk: strekkoden sendes til <code>world.openfoodfacts.org</code> (produkt-API) sammen med forespurte felt og en beskrivende User-Agent.</li>
-        <li>Tekstsøk: søketeksten sendes til <code>search.openfoodfacts.org</code> med parametre som side, sidestørrelse, språkpreferanser og ønskede produktfelt.</li>
-        <li>Forespørselen kan dermed inneholde det du skrev/skannet, tekniske HTTP-hoder (inkl. User-Agent) og vanlige nettverksmetadata (f.eks. IP-adresse hos mottaker).</li>
-        <li>Appen bruker ikke API-nøkkel for Open Food Facts. Se også
-          <a href="https://world.openfoodfacts.org/terms-of-use" rel="noopener noreferrer">Open Food Facts’ vilkår</a>
-          og
-          <a href="https://world.openfoodfacts.org/privacy" rel="noopener noreferrer">personvern</a>.</li>
-      </ul>
-      <p>
-        Når du bruker Health Connect for treningsøkter, leses data via plattform-API på enheten.
-        VictoryForm laster ikke opp Health Connect-data til egne skytjenester i den beskrevne flyten.
-      </p>
-      <p>Ingen annonse- eller analyse-SDK er del av den gjennomgåtte app-kjernen for denne erklæringen.</p>
-    </section>
-
-    <section class="card" aria-labelledby="h-legal">
-      <h2 id="h-legal">9. Rettslig grunnlag</h2>
-      <ul>
-        <li>Avtale / tjenesteyting for funksjoner du bruker i appen.</li>
-        <li>Samtykke for Health Connect-tilkobling og tilhørende lesing (når aktivert).</li>
-      </ul>
-      <p class="note">
-        Endelig valg og formulering av rettslig grunnlag bør bekreftes juridisk.
-        Berettiget interesse er ikke oppgitt som aktiv begrunnelse i denne erklæringen uten slik avklaring.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-rights">
-      <h2 id="h-rights">10. Dine rettigheter</h2>
-      <p>
-        Du kan be om innsyn, retting, sletting, begrensning, dataportabilitet (der det gjelder)
-        og klage til Datatilsynet.
-        Kontakt
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>.
-        Du kan også slette lokale data i appen og trekke tilbake Health Connect-tillatelser i systemet.
-        For serverkonto, se
-        <a href="delete-account-nb.html">Be om sletting av konto</a>.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-retention">
-      <h2 id="h-retention">11. Lagringstid</h2>
-      <p>
-        Data lagres lokalt til du sletter dem, avinstallerer appen, eller til appens regler for soft-slett gjelder.
-        Sikkerhetskopier utenfor appen styres av deg.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-changes">
-      <h2 id="h-changes">12. Endringer</h2>
-      <p>
-        Ved materielle endringer — inkludert endring av behandlingsansvarlig, kontaktadresse,
-        appnavn eller Health Connect-funksjoner — oppdateres denne erklæringen på
-        <a href="https://victoryform-app.github.io/victoryform-privacy/">https://victoryform-app.github.io/victoryform-privacy/</a>
-        med ny dato.
-      </p>
-    </section>
-
-    <footer>
-      <p>Denne teksten er ikke juridisk rådgivning.</p>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <header class="page-header">
+      <p class="eyebrow">Personvern</p>
+      <h1>Personvernerklæring</h1>
+      <p class="meta">Sist oppdatert: 9. desember 2026</p>
+      <p class="meta">Denne erklæringen beskriver hvordan VictoryForm («vi») behandler personopplysninger når du bruker VictoryForm-appene (Android og iOS), inkludert en lukket beta med inviterte testere.</p>
+      <p class="meta">Vi hevder ikke sertifisert GDPR-etterlevelse. Rettslige grunnlag nedenfor er fastsatt for denne begrensede lukkede betaen og samsvarer med hvordan produktet ber om samtykke der det er relevant.</p>
+      <p class="meta">Relaterte sider: <a href="terms-nb.html">Brukervilkår</a> · <a href="delete-account-nb.html">Be om kontosletting</a></p>
+    </header>
+<section class="card" aria-labelledby="h-1">
+  <h2 id="h-1">1. Behandlingsansvarlig</h2>
+  <p><strong>Behandlingsansvarlig:</strong> Eman Inbumallan (privatperson), Norge. <strong>Kontakt:</strong> <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a> <strong>Nettsted:</strong> https://victoryform.app</p>
+<p>Vi publiserer <strong>ikke</strong> gateadresse eller privat telefonnummer. Google Play trader-/forretningsadresse avklares med Google; vi finner ikke på en alternativ adresse.</p>
+<p>Det er ikke registrert aksjeselskap for appen for øyeblikket. Hvis det endres, oppdaterer vi erklæringen.</p>
+</section>
+<section class="card" aria-labelledby="h-2">
+  <h2 id="h-2">2. Hva VictoryForm er</h2>
+  <p>VictoryForm hjelper deg å logge <strong>trening</strong>, <strong>kroppsvekt</strong> og <strong>ernæring</strong> primært <strong>på enheten</strong>. Coaching og matestimater er <strong>velværeverktøy</strong>, ikke medisinsk råd, diagnose eller behandling. Tjenesten er <strong>ikke</strong> ment for klinisk bruk.</p>
+<p><strong>Lukket beta:</strong> Ment for <strong>voksne 18 år og eldre</strong>, med <strong>kontrollerte invitasjoner</strong>, prioritert mot <strong>Europa</strong>. Land utenfor nåværende vurdert omfang vurderes før invitasjon. Live AI-funksjoner er ikke for brukere under 18.</p>
+</section>
+<section class="card" aria-labelledby="h-3">
+  <h2 id="h-3">3. Hva som gjelder i den lukkede betaen</h2>
+  <table>
+<tr><th>Funksjon</th><th>Lukket beta</th></tr>
+<tr><td>Lokal trening, matdagbok, vekt, kryptert <code>.avena</code>-sikkerhetskopi</td><td>Tilgjengelig</td></tr>
+<tr><td>Open Food Facts-søk / strekkode / produktbilder</td><td>Tilgjengelig (krever nett)</td></tr>
+<tr><td>Sky-synk av trening/mat mellom enheter via VictoryForm</td><td><strong>Av</strong></td></tr>
+<tr><td>Valgfri Google Health Connect (Android)</td><td>Tilgjengelig når du kobler til</td></tr>
+<tr><td>Valgfri Apple Health (iOS)</td><td><strong>Steglesing</strong> når du aktiverer det; VictoryForm skriver <strong>ikke</strong> økter til Apple Health; import av økter er <strong>ikke</strong> tilgjengelig</td></tr>
+<tr><td>Innlogging (e-post engangskode)</td><td>Brukes når betaversjonen krever konto for AI eller kontofunksjoner</td></tr>
+<tr><td>Live AI Coach og Food AI (Google Gemini)</td><td>Kun for et begrenset sett <strong>godkjente kontoer</strong> (maksimum <strong>25</strong>), etter voksenbekreftelse og samtykke; andre testere beholder vanlige lokale funksjoner <strong>uten</strong> betalt AI. Live AI kan være av til separat aktivering</td></tr>
+<tr><td>Betatilbakemelding (Mer-menyen)</td><td>Tilgjengelig — melding og valgfritt skjermbilde via e-postappen</td></tr>
+<tr><td>Analyse- / reklame-SDK-er</td><td>Ikke i bruk</td></tr>
+</table>
+<p>Funksjoner som er <strong>av</strong>, <strong>ikke aktivert</strong>, eller <strong>begrenset til godkjente kontoer</strong> beskrives slik. Enkelte kontroller i appen (for eksempel kontosletting) kan også avhenge av <strong>klientkonfigurasjonen i din spesifikke betaversjon</strong>.</p>
+</section>
+<section class="card" aria-labelledby="h-4">
+  <h2 id="h-4">4. Personopplysninger vi behandler</h2>
+  <table>
+<tr><th>Kategori</th><th>Eksempler</th><th>Typisk lagring</th></tr>
+<tr><td>Profil</td><td>Valgfritt navn, fødselsår, høyde, mål, enheter</td><td>På enheten</td></tr>
+<tr><td>Trening, vekt, ernæring</td><td>Økter, dagbok, oppskrifter</td><td>På enheten</td></tr>
+<tr><td>Health Connect (valgfritt)</td><td>Bekreftede øktimporter; stegtotaler</td><td>På enheten</td></tr>
+<tr><td>Apple Health (valgfritt)</td><td>Stegtotaler når steglesing er aktivert</td><td>På enheten; lastes ikke opp til VictoryForm-sky mens synk er av</td></tr>
+<tr><td>Sensitive notater / kroppsområder</td><td>Fritekstnotater; valgfrie kroppsområder</td><td>På enheten etter <strong>uttrykkelig lokalt samtykke</strong> ved første lagring; <strong>sendes aldri til AI</strong></td></tr>
+<tr><td>Coach-chat</td><td>Samtale på enheten</td><td>På enheten; meldinger/kontekst sendes kun når live AI kjører med ditt samtykke</td></tr>
+<tr><td>Open Food Facts</td><td>Søk, strekkode, bilde-URL</td><td>Sendes til Open Food Facts</td></tr>
+<tr><td>Konto (ved innlogging)</td><td>E-post for engangskoder; bruker-id</td><td>Auth-leverandør (produksjonsdatabase i EU — Paris)</td></tr>
+<tr><td>Voksenbekreftelse</td><td>Uttrykkelig 18+-bekreftelse; valgfritt fødselsår</td><td>Knyttet til kontoen på hostet backend</td></tr>
+<tr><td>Live AI Coach / Food AI</td><td>Melding/kontekst eller matbilde</td><td>Behandles av Google Gemini (betalt sti) via backend når live AI er på for kontoen</td></tr>
+<tr><td>Bruks- og integritetsregistre</td><td>AI-måling / kvoter / kostnad; operasjonslogger for kontosletting</td><td>Hostet backend</td></tr>
+<tr><td>Betatilbakemelding</td><td>Tekst, valgfritt skjermbilde</td><td>Sendes av deg via e-postappen til victoryform.app@gmail.com</td></tr>
+</table>
+<p>Vi tilbyr for øyeblikket <strong>ikke</strong>: automatisk historisk helse-tilbakefylling; kontinuerlig bakgrunnslesting av helse; sending av importert Health Connect-/Apple Health-data til Gemini; eller sky-synk av treningshistorikk.</p>
+</section>
+<section class="card" aria-labelledby="h-5">
+  <h2 id="h-5">5. Formål og rettslig grunnlag (GDPR)</h2>
+  <table>
+<tr><th>Formål</th><th>Art. 6</th><th>Art. 9 hvis særlige kategorier</th></tr>
+<tr><td>Lokal trening, ernæring og sikkerhetskopi</td><td>Avtale og/eller berettiget interesse</td><td>Vanligvis ikke aktuelt</td></tr>
+<tr><td>Valgfri Health Connect / Apple Health</td><td>Samtykke</td><td>Uttrykkelig samtykke (art. 9(2)(a)) der det er aktuelt</td></tr>
+<tr><td>Valgfrie helsenotater / kroppsområder lokalt</td><td>Samtykke (engangsbekreftelse før første lagring)</td><td>Uttrykkelig samtykke (art. 9(2)(a)) der det er aktuelt</td></tr>
+<tr><td>Kontoinnlogging og administrasjon</td><td>Avtale</td><td>Vanligvis ikke art. 9</td></tr>
+<tr><td>Voksenberettigelse for lukket-beta AI</td><td>Avtale / betingelse for AI-beta</td><td>Fødselsår er personopplysning hvis oppgitt</td></tr>
+<tr><td>Live AI Coach / Food AI for godkjente kontoer</td><td><strong>Samtykke</strong> (egne samtykker; AI er valgfritt)</td><td>Uttrykkelig samtykke (art. 9(2)(a)) der chat/kontekst kan være særlige kategorier</td></tr>
+<tr><td>Sikkerhet, måling og økonomisk integritet for AI</td><td>Berettiget interesse</td><td>Vanligvis ikke innholdsnivå helsedata</td></tr>
+<tr><td>Betatilbakemelding</td><td>Samtykke og/eller berettiget interesse</td><td>Unngå særlige kategorier i skjermbilder</td></tr>
+<tr><td>Open Food Facts-oppslag</td><td>Avtale og/eller berettiget interesse</td><td>Vanligvis ikke art. 9</td></tr>
+</table>
+<h3>Tilbaketrekking og reaktivering av samtykke</h3>
+<ul>
+<li><strong>AI Coach</strong>-datadeling og <strong>Food AI</strong>-bildeanalyse har <strong>uavhengige</strong> samtykker. Du kan slå hver av i Coach → Personvern og AI.</li>
+<li>Å slå av stopper <strong>nye</strong> AI-forespørsler. Det sletter <strong>ikke</strong> kopier leverandøren allerede kan ha (for eksempel logger for misbruksovervåking). Lokale treningsøkter, matlogg og konto blir værende.</li>
+<li>Å slå AI på igjen krever <strong>nytt uttrykkelig samtykke</strong>.</li>
+<li><strong>Lokale sensitive helsenotater / kroppsområder:</strong> trekk tilbake i Profil → Helse uten automatisk sletting; tøm notater manuelt om ønskelig. Ny lagring etter tilbaketrekking krever samtykke på nytt.</li>
+</ul>
+</section>
+<section class="card" aria-labelledby="h-6">
+  <h2 id="h-6">6. Helseplattformer</h2>
+  <p>Kobling er <strong>valgfri</strong>. <strong>Apple Health i denne betaen</strong> er begrenset til <strong>steglesing</strong>. Mens sky-synk er av og Helse→AI ikke er implementert, sender vi <strong>ikke</strong> Health Connect- eller Apple Health-data til Gemini eller VictoryForm-skylagring.</p>
+</section>
+<section class="card" aria-labelledby="h-7">
+  <h2 id="h-7">7. Sikkerhetskopi og kryptering</h2>
+  <p>Kryptert <code>.avena</code>-eksport/gjenoppretting; enkelte sensitive notater holdes utenfor nye <code>.avena</code>-filer der produktet dokumenterer det. HTTPS for nettverkskall.</p>
+</section>
+<section class="card" aria-labelledby="h-8">
+  <h2 id="h-8">8. Tredjeparter</h2>
+  <p><strong>Open Food Facts</strong>, <strong>Supabase</strong> (produksjons-DB i EU/Paris), <strong>Google Gemini</strong> på betalt sti for godkjente kontoer (databehandler for prompts/svar; 55 dagers abuse-logging; underleverandørliste hos Google). Tilbakemelding via e-postapp. Ingen reklame-/analyse-SDK i denne betaen.</p>
+</section>
+<section class="card" aria-labelledby="h-9">
+  <h2 id="h-9">9. Internasjonale overføringer</h2>
+  <p>Kan omfatte Google Gemini, e-postlevering og Open Food Facts/CDN. Overføringsverktøy følger publiserte processortermer (f.eks. adequacy/SCC slik leverandørene dokumenterer).</p>
+</section>
+<section class="card" aria-labelledby="h-10">
+  <h2 id="h-10">10. Lagringstid</h2>
+  <p>Godkjente mål: AI-ledgere <strong>24 måneder</strong> rullerende; sletteoperasjoner <strong>12 måneder</strong> etter terminal status; tilbakemeldings-e-post <strong>12 måneder</strong> (manuelt); Google abuse <strong>55 dager</strong>. Produksjonssletting av ledgere er <strong>ikke aktivert</strong>; lokalt dry-run-verktøy finnes.</p>
+</section>
+<section class="card" aria-labelledby="h-11">
+  <h2 id="h-11">11. Kontosletting</h2>
+  <p><strong>Backend (produksjon):</strong> Hostet kundekontosletting er <strong>aktivert</strong>. <strong>Apper:</strong> Avhenger av klientkonfigurasjon i betaversjonen. <strong>Web:</strong> https://victoryform-app.github.io/victoryform-privacy/delete-account.html Lokale data på enheten beholdes bevisst; Google abuse-kopier og enkelte revisjonslogger slettes ikke fullt ut.</p>
+</section>
+<section class="card" aria-labelledby="h-12">
+  <h2 id="h-12">12. Dine rettigheter</h2>
+  <p>Innsyn, retting, sletting, begrensning, dataportabilitet (der vilkårene er oppfylt), protest mot berettiget interesse, tilbaketrekking av samtykke, og klage til <strong>Datatilsynet</strong> (https://www.datatilsynet.no/). Kontakt: victoryform.app@gmail.com.</p>
+</section>
+<section class="card" aria-labelledby="h-13">
+  <h2 id="h-13">13. Barn</h2>
+  <p>Lukket beta er for <strong>voksne (18+)</strong>. Ikke bruk live AI hvis du er under 18.</p>
+</section>
+<section class="card" aria-labelledby="h-14">
+  <h2 id="h-14">14. Endringer</h2>
+  <p>Materielle endringer publiseres på den offentlige URL-en med oppdatert dato.</p>
+</section>
+  
+    <footer class="page-footer">
+      <span><a href="https://victoryform.app/nb.html">Hjem</a> · <a href="terms-nb.html">Brukervilkår</a> · <a href="delete-account-nb.html">Kontosletting</a></span>
+      <span><a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a></span>
     </footer>
   </main>
 </body>

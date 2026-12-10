@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Personvern / Privacy — VictoryForm</title>
-  <meta name="description" content="Privacy policy for VictoryForm" />
-  <link rel="stylesheet" href="styles.css" />
+  <title>VictoryForm — Privacy / Personvern</title>
+  <meta name="theme-color" content="#0c0c0c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/fonts.css?v=a720" />
+  <link rel="stylesheet" href="vf-legal.css?v=a720" />
   <script>
-    // Prefer browser language; no analytics, no cookies.
     (function () {
       var lang = (navigator.language || "nb").toLowerCase();
       var target = lang.indexOf("en") === 0 ? "en.html" : "nb.html";
@@ -18,22 +20,30 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#chooser">Skip to language choice</a>
-  <main id="chooser" class="wrap">
-    <header>
-      <p class="brand">VictoryForm</p>
-      <h1>Personvern / Privacy</h1>
-      <p class="meta">Velg språk / Choose language</p>
-    </header>
-    <div class="card">
-      <p class="lang">
-        <a href="nb.html" hreflang="nb">Norsk</a>
-        <a href="en.html" hreflang="en">English</a>
-      </p>
-      <p class="note">
-        Kontakt / Contact:
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>
-      </p>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand-link" href="https://victoryform.app/nb.html">
+        <img src="assets/brand/logo-emblem.png" width="34" height="34" alt="" />
+        <span>VictoryForm</span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://victoryform.app/nb.html">Hjem</a>
+        <a class="btn btn-ghost" href="https://victoryform.app/en.html">Home</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="chooser-card card">
+      <img src="assets/brand/logo-hero.png" width="480" height="480" alt="VictoryForm" />
+      <p class="eyebrow">Personvern / Privacy</p>
+      <h1>Velg språk / Choose language</h1>
+      <div class="chooser-actions">
+        <a class="btn btn-primary" href="nb.html">Norsk</a>
+        <a class="btn btn-ghost" href="en.html">English</a>
+      </div>
+      <p class="note" style="margin-top:1.25rem"><a href="terms-nb.html">Brukervilkår</a> · <a href="terms-en.html">Terms</a></p>
+      <p class="note"><a href="delete-account.html">Slett konto / Delete account</a></p>
+      <p class="note">Kontakt: <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a></p>
     </div>
   </main>
 </body>

@@ -3,308 +3,199 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — VictoryForm</title>
-  <meta name="description" content="Privacy policy for VictoryForm, a local Android training and nutrition app." />
-  <link rel="stylesheet" href="styles.css" />
+  <title>VictoryForm — Privacy Policy (English) — VictoryForm</title>
+  <meta name="description" content="VictoryForm privacy policy" />
+    <meta name="theme-color" content="#0c0c0c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/fonts.css?v=a720" />
+  <link rel="stylesheet" href="vf-legal.css?v=a720" />
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
-  <main id="content" class="wrap">
-    <header>
-      <nav class="lang" aria-label="Language">
-        <a href="nb.html" hreflang="nb">Norsk</a>
-        <a href="en.html" aria-current="page" hreflang="en">English</a>
-      </nav>
-      <p class="brand">VictoryForm</p>
-      <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: 2 December 2026</p>
-      <p class="meta">Public URL:
-        <a href="https://victoryform-app.github.io/victoryform-privacy/">https://victoryform-app.github.io/victoryform-privacy/</a>
-      </p>
-    </header>
-
-    <section class="card" aria-labelledby="h-controller">
-      <h2 id="h-controller">1. Controller</h2>
-      <p>
-        The controller is a private individual:
-        Eman Inbumallan,
-        Norway.
-      </p>
-      <p>
-        No company (e.g. limited company) or paid organisation is registered for the app at this time.
-        Privacy contact:
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>.
-      </p>
-      <p class="note">
-        A public street address is not required in this policy for the current setup.
-        If a company is formed later, this policy will be updated with the new controller and contact details.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-what">
-      <h2 id="h-what">2. What the app is</h2>
-      <p>
-        VictoryForm is a local Android training and nutrition app.
-        You can log workouts, manual body weight, and food, and create encrypted backups.
-        Most data stays on your device. The app does not require an account.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-active">
-      <h2 id="h-active">3. What is active now</h2>
-      <p>In the regular app version described here, the following is active:</p>
-      <ul>
-        <li>Local workout logging (sessions, exercises, sets, manual activities).</li>
-        <li>Manual body weight with local history and chart.</li>
-        <li>Food diary, custom foods/recipes, and nutrients stored locally.</li>
-        <li>Search/scan via Open Food Facts (see section 8).</li>
-        <li>Encrypted local backup (.avena) that you export and restore yourself.</li>
-        <li>In-app wipe / deletion of local data.</li>
-        <li>Optional Health Connect connection for <strong>reading workout sessions</strong>
-          (<code>READ_EXERCISE</code>) and <strong>manual import</strong> of one selected session
-          at a time (see section 5).</li>
-        <li>Optional <strong>steps reading</strong> via Health Connect (<code>READ_STEPS</code>) to
-          show today’s step aggregate on Progress after your consent (see section 5). Totals are
-          not stored permanently in this version.</li>
-        <li>Optional <strong>weight reading</strong> via Health Connect (<code>READ_WEIGHT</code>) to
-          show recent weight samples temporarily on Progress after your consent (see section 5).
-          HC weight is not saved automatically to local weight history in this version.</li>
-      </ul>
-      <p>
-        Automatic workout import is <strong>not</strong> enabled in this version.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-data">
-      <h2 id="h-data">4. Data we process</h2>
-      <div class="table-wrap" role="region" aria-label="Data categories" tabindex="0">
-        <table>
-          <thead>
-            <tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Storage</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Profile</td>
-              <td>Optional name, birth year, height, start weight, goals, units</td>
-              <td>On device</td>
-            </tr>
-            <tr>
-              <td>Training</td>
-              <td>Sessions, exercises, sets, duration, manual activities</td>
-              <td>On device</td>
-            </tr>
-            <tr>
-              <td>Body weight</td>
-              <td>Manual entries and chart. Any HC weight is shown temporarily and kept
-                separate from manual history.</td>
-              <td>Manual: on device. HC weight: temporary display (not automatic history)</td>
-            </tr>
-            <tr>
-              <td>Nutrition</td>
-              <td>Food diary, custom foods/recipes, nutrients</td>
-              <td>On device</td>
-            </tr>
-            <tr>
-              <td>Health Connect (optional)</td>
-              <td>Workout sessions you choose to import (time, duration, activity type,
-                optional distance, source app). Today’s step aggregate and recent weight samples
-                shown temporarily after consent.</td>
-              <td>Read via Health Connect; imported sessions stored locally; steps/HC weight without permanent storage</td>
-            </tr>
-            <tr>
-              <td>Backup</td>
-              <td>Encrypted export file you choose to save or share</td>
-              <td>File you choose; temporary keys in secure device storage</td>
-            </tr>
-            <tr>
-              <td>Voluntary account (when enabled)</td>
-              <td>Email address for one-time codes (OTP); auth user id and session at the provider</td>
-              <td>Supabase Auth in the EU (Frankfurt). Workouts/food/weight are not uploaded by sign-in alone</td>
-            </tr>
-          </tbody>
-        </table>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand-link" href="https://victoryform.app/en.html">
+        <img src="assets/brand/logo-emblem.png" width="34" height="34" alt="" />
+        <span>VictoryForm</span>
+      </a>
+      <div class="nav-actions">
+        <nav class="lang-switch" aria-label="Language">
+          <a href="nb.html" hreflang="nb">Norsk</a>
+          <a href="en.html" hreflang="en" aria-current="page">English</a>
+        </nav>
+        <a class="btn btn-ghost" href="https://victoryform.app/en.html">Home</a>
       </div>
-      <p class="note">
-        Android auto-backup is disabled. Soft-deleted items may remain stored locally until removed
-        per app rules.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-hc">
-      <h2 id="h-hc">5. Health Connect</h2>
-      <p>Connecting is optional and does not require a VictoryForm account.</p>
-
-      <h3>5.1 Status in the regular app now</h3>
-      <ul>
-        <li>After you connect Health Connect, VictoryForm may request
-          <strong>read access to workout sessions</strong> (<code>READ_EXERCISE</code>).</li>
-        <li>“Browse available sessions” temporarily shows which sessions exist. Nothing is saved
-          merely because you browse the list.</li>
-        <li>You choose which session to import. The app imports
-          <strong>one</strong> session per confirmed action — not several at once.</li>
-        <li>Import happens only after your active confirmation.</li>
-        <li>When a session is imported, the following is stored locally in workout history:
-          activity type (or your classification), start time, duration, optional distance,
-          that the source is a Health Connect import, an external identifier used for
-          deduplication, and optionally the source app package name (e.g. the fitness app
-          the session came from). The app does not invent sets/reps and does not request
-          heart rate or a GPS route.</li>
-        <li>The same session is not imported again as a duplicate (dedup via external identifier).</li>
-        <li>After you explicitly connect steps, VictoryForm may request
-          <strong>read access to steps</strong> (<code>READ_STEPS</code>). The app reads
-          today’s aggregate via Health Connect (<code>COUNT_TOTAL</code> / equivalent platform
-          aggregate) to avoid double-counting across sources. Steps are shown on Progress and
-          held in temporary memory; they are <strong>not</strong> stored permanently in local
-          history, backup, or cloud in this version.</li>
-        <li>Automatic steps refresh on app open/resume runs only after you have connected
-          steps; missing permission stops reading without opening a new dialog.</li>
-        <li>After you explicitly connect weight, VictoryForm may request
-          <strong>read access to body weight</strong> (<code>READ_WEIGHT</code>). The app reads
-          recent samples (up to about 30 days) via Health Connect and shows them temporarily
-          on Progress. HC weight is kept separate from manual weight history and is
-          <strong>not</strong> saved automatically locally, in backup, or in the cloud in this
-          version.</li>
-        <li>Automatic HC weight refresh on app open/resume runs only after you have connected
-          weight; missing permission or an empty period stops reading without opening a new
-          dialog and does not overwrite manual entries.</li>
-        <li>When steps and weight are enabled, the production manifest declares
-          <code>READ_EXERCISE</code>, <code>READ_STEPS</code>, and <code>READ_WEIGHT</code> —
-          no other HC permissions.</li>
-        <li>The app does not request write access to Health Connect and does not request
-          <code>ACTIVITY_RECOGNITION</code>.</li>
-      </ul>
-
-      <h3>5.2 Not enabled yet</h3>
-      <ul>
-        <li><strong>Automatic saving of HC weight</strong> into local weight history
-          (persist/import) — not active; manual weight logging works as before.</li>
-        <li><strong>Automatic workout import</strong> (without your selection/confirmation) — not active.</li>
-      </ul>
-      <p>
-        You can disconnect in the app and/or revoke permissions in system Health Connect settings.
-        New reading then stops. Local data already saved is not automatically deleted on disconnect.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-backup">
-      <h2 id="h-backup">6. Local storage, backup, deletion</h2>
-      <ul>
-        <li>Ordinary app data is stored locally on the device.</li>
-        <li>You can export an encrypted backup and restore it.</li>
-        <li>You can wipe local data using the in-app delete function.</li>
-        <li>Backup files you store outside the app are under your control.</li>
-      </ul>
-    </section>
-
-    <section class="card" aria-labelledby="h-account">
-      <h2 id="h-account">7. Account, cloud, and paid services</h2>
-      <p>
-        VictoryForm does <strong>not</strong> require an account. You can use workouts, food, weight,
-        and local <code>.avena</code> backup without signing up.
-      </p>
-      <p>
-        When a voluntary account is enabled (first in a separate QA test build, later possibly in the
-        regular app):
-      </p>
-      <ul>
-        <li>Sign-in uses <strong>email and a one-time code</strong> (OTP), not a password stored in the app.</li>
-        <li>Your email is processed by <strong>Supabase Auth</strong> in the EU Frankfurt region to send
-          and verify the code and maintain a session.</li>
-        <li>Sign-in and sign-out do <strong>not</strong> delete local workout, food, weight, or profile data.</li>
-        <li>Sign-in does <strong>not</strong> automatically upload guest data to the cloud. Sync starts only
-          after a separate, explicit “bring local data” step (when that feature is enabled).</li>
-        <li>Encrypted local <code>.avena</code> backup remains independent of the account.</li>
-      </ul>
-      <p>
-        Premium subscriptions and paid network services are <strong>not</strong> active in this policy.
-        Cloud mirroring of training data is not enabled in the regular app version described here.
-      </p>
-      <h3>7.1 Requesting server account deletion</h3>
-      <p>
-        If you have a voluntary server account, you can request deletion of the sign-in identity
-        without the app installed. See
-        <a href="delete-account-en.html">Request account deletion</a>
-        or email
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>
-        with subject “Account deletion request”.
-      </p>
-      <ul>
-        <li>An email request alone does not authorize deletion; ownership is verified first.</li>
-        <li>Processing is manual after verification — not automatic or instant on receipt.</li>
-        <li>Server deletion removes sign-in. Local workout/food/weight data and exported <code>.avena</code> backups are not erased automatically.</li>
-        <li>Some audit and usage records may be retained for integrity and abuse prevention.</li>
-        <li>In-app account deletion is not promised as always available in the regular app; the email request is the public path described here.</li>
-      </ul>
-    </section>
-
-    <section class="card" aria-labelledby="h-third">
-      <h2 id="h-third">8. Transfers to servers and third parties</h2>
-      <p>
-        Training, weight, and food-diary data are not sent to VictoryForm’s own servers in the active
-        features described here.
-      </p>
-      <p><strong>Open Food Facts (when you search or scan):</strong></p>
-      <ul>
-        <li>Barcode lookup: the barcode is sent to <code>world.openfoodfacts.org</code> (product API) with requested fields and a descriptive User-Agent.</li>
-        <li>Text search: your query is sent to <code>search.openfoodfacts.org</code> with parameters such as page, page size, language preferences, and requested product fields.</li>
-        <li>A request may therefore include what you typed/scanned, technical HTTP headers (including User-Agent), and ordinary network metadata (e.g. IP address at the recipient).</li>
-        <li>The app does not use an API key for Open Food Facts. See also
-          <a href="https://world.openfoodfacts.org/terms-of-use" rel="noopener noreferrer">Open Food Facts’ terms</a>
-          and
-          <a href="https://world.openfoodfacts.org/privacy" rel="noopener noreferrer">privacy</a>.</li>
-      </ul>
-      <p>
-        When you use Health Connect for workout sessions, data is read via the on-device platform API.
-        VictoryForm does not upload Health Connect data to its own cloud services in the described flow.
-      </p>
-      <p>No advertising or analytics SDK is part of the reviewed app core for this policy.</p>
-    </section>
-
-    <section class="card" aria-labelledby="h-legal">
-      <h2 id="h-legal">9. Legal bases</h2>
-      <ul>
-        <li>Contract / service delivery for features you use in the app.</li>
-        <li>Consent for Health Connect connection and related reading (when enabled).</li>
-      </ul>
-      <p class="note">
-        The final choice and wording of legal bases should be confirmed legally.
-        Legitimate interests is not stated as an active basis in this policy without such confirmation.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-rights">
-      <h2 id="h-rights">10. Your rights</h2>
-      <p>
-        You may request access, rectification, erasure, restriction, portability (where applicable),
-        and lodge a complaint with a supervisory authority (in Norway: Datatilsynet).
-        Contact
-        <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a>.
-        You can also wipe local data in the app and revoke Health Connect permissions in the system.
-        For the server account, see
-        <a href="delete-account-en.html">Request account deletion</a>.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-retention">
-      <h2 id="h-retention">11. Retention</h2>
-      <p>
-        Data remains on device until you delete it, uninstall the app, or soft-delete rules apply.
-        Backup files outside the app are under your control.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="h-changes">
-      <h2 id="h-changes">12. Changes</h2>
-      <p>
-        Material changes — including changes to the controller, contact details,
-        app name, or Health Connect features — will be posted at
-        <a href="https://victoryform-app.github.io/victoryform-privacy/">https://victoryform-app.github.io/victoryform-privacy/</a>
-        with a new date.
-      </p>
-    </section>
-
-    <footer>
-      <p>This text is not legal advice.</p>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    <header class="page-header">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy policy</h1>
+      <p class="meta">Last updated: 9 December 2026</p>
+      <p class="meta">This policy describes how VictoryForm (“we”, “us”) processes personal data when you use the VictoryForm mobile apps (Android and iOS), including a closed beta with invited testers.</p>
+      <p class="meta">We do not claim certified GDPR compliance. Legal bases below are those adopted for this limited closed beta and match how the product requests consent where relevant.</p>
+      <p class="meta">Related pages: <a href="terms-en.html">Terms of use</a> · <a href="delete-account-en.html">Request account deletion</a></p>
+    </header>
+<section class="card" aria-labelledby="h-1">
+  <h2 id="h-1">1. Who is responsible</h2>
+  <p><strong>Controller:</strong> Eman Inbumallan (private individual), Norway. <strong>Contact:</strong> <a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a> <strong>Website:</strong> https://victoryform.app</p>
+<p>We do <strong>not</strong> publish a residential street address or private phone number. Google Play trader / business-address requirements are being clarified with Google; we will not invent an alternative address.</p>
+<p>No limited company is registered for the app at this time. If that changes, we will update this policy.</p>
+</section>
+<section class="card" aria-labelledby="h-2">
+  <h2 id="h-2">2. What VictoryForm is</h2>
+  <p>VictoryForm helps you log <strong>training</strong>, <strong>body weight</strong>, and <strong>nutrition</strong> primarily <strong>on your device</strong>. Coaching and food estimates are <strong>wellness tools</strong>, not medical advice, diagnosis, or treatment. The service is <strong>not</strong> intended for clinical use.</p>
+<p><strong>Closed beta:</strong> Intended for <strong>adults aged 18 and over</strong>, with <strong>controlled invitations</strong>, prioritizing <strong>Europe</strong>. Additional countries are assessed before inviting users outside the current assessed scope. Live AI features are not for users under 18.</p>
+</section>
+<section class="card" aria-labelledby="h-3">
+  <h2 id="h-3">3. What applies in the closed beta</h2>
+  <table>
+<tr><th>Capability</th><th>Closed beta</th></tr>
+<tr><td>Local workouts, food diary, weight, encrypted <code>.avena</code> backup</td><td>Available</td></tr>
+<tr><td>Open Food Facts search / barcode / product images</td><td>Available (needs network)</td></tr>
+<tr><td>Cloud sync of workouts/food between devices via VictoryForm</td><td><strong>Off</strong></td></tr>
+<tr><td>Optional Google Health Connect (Android)</td><td>Available when you connect it</td></tr>
+<tr><td>Optional Apple Health (iOS)</td><td><strong>Step reading</strong> when you enable it; VictoryForm does <strong>not</strong> write workouts to Apple Health; workout import from Apple Health is <strong>not</strong> available</td></tr>
+<tr><td>Sign-in (email one-time code)</td><td>Used when the beta build requires an account for AI or account features</td></tr>
+<tr><td>Live AI Coach and Food AI (Google Gemini)</td><td>Available <strong>only</strong> to a limited set of <strong>approved accounts</strong> (maximum <strong>25</strong>), after adult confirmation and consent; other testers keep ordinary local features <strong>without</strong> paid AI. Live AI may remain off until separately activated</td></tr>
+<tr><td>Beta feedback (More menu)</td><td>Available — message and optional screenshot via your email app</td></tr>
+<tr><td>Analytics / advertising SDKs</td><td>Not used</td></tr>
+</table>
+<p>Features that are <strong>off</strong>, <strong>not yet activated</strong>, or <strong>limited to approved accounts</strong> are described that way. Availability of some in-app controls (for example account deletion) can also depend on the <strong>client configuration of your specific beta build</strong> and may require physical acceptance on that build.</p>
+</section>
+<section class="card" aria-labelledby="h-4">
+  <h2 id="h-4">4. Personal data we process</h2>
+  <table>
+<tr><th>Category</th><th>Examples</th><th>Typical storage</th></tr>
+<tr><td>Profile</td><td>Optional name, birth year, height, goals, units</td><td>On your device</td></tr>
+<tr><td>Training, weight, nutrition</td><td>Sessions, diary, recipes</td><td>On your device</td></tr>
+<tr><td>Health Connect (optional)</td><td>Confirmed workout imports; step totals when connected</td><td>On device; some Android imports may be included in <code>.avena</code> backups</td></tr>
+<tr><td>Apple Health (optional)</td><td>Step totals when step reading is enabled</td><td>On device / protected iOS storage; not uploaded to VictoryForm cloud while sync is off</td></tr>
+<tr><td>Sensitive notes / body areas</td><td>Free-text wellness notes; optional body-area selections</td><td>On device after <strong>explicit local consent</strong> on first save; <strong>never sent to AI</strong></td></tr>
+<tr><td>Coach chat history</td><td>Conversation on device</td><td>On device; messages/context sent only when live AI runs with your consent</td></tr>
+<tr><td>Open Food Facts lookups</td><td>Search text, barcode, image URL requests</td><td>Sent to Open Food Facts; results may be saved locally if you add food</td></tr>
+<tr><td>Account (when signed in)</td><td>Email for one-time codes; user id</td><td>Auth provider (production database in the EU — Paris region)</td></tr>
+<tr><td>Adult confirmation</td><td>Explicit 18+ confirmation; optional birth year</td><td>Linked to your account on our hosted backend</td></tr>
+<tr><td>Live AI Coach</td><td>Your message and limited consented context</td><td>Processed by Google Gemini (Paid API path) via our backend when live AI is on for your account</td></tr>
+<tr><td>Live Food AI</td><td>Meal photo (prepared/sanitized) and analysis result</td><td>Processed by Google Gemini via our backend when live AI is on for your account</td></tr>
+<tr><td>Usage and integrity records</td><td>AI usage / allowance / cost metering; account-deletion operation records</td><td>Our hosted backend</td></tr>
+<tr><td>Beta feedback</td><td>Category, text, optional screenshot, basic app/device info</td><td>Sent by you via your mail app to victoryform.app@gmail.com</td></tr>
+<tr><td>Backups you export</td><td>Encrypted <code>.avena</code> file</td><td>Under your control outside the app</td></tr>
+</table>
+<p>We do <strong>not</strong> currently offer: automatic historical health backfill; continuous background health reading; sending imported Health Connect or Apple Health data to Gemini; or cloud sync of your fitness history.</p>
+</section>
+<section class="card" aria-labelledby="h-5">
+  <h2 id="h-5">5. Purposes and legal bases (GDPR)</h2>
+  <table>
+<tr><th>Purpose</th><th>Art. 6 basis</th><th>Art. 9 basis if special-category data arises</th></tr>
+<tr><td>Provide local training, nutrition, and backup features</td><td>Performance of a contract and/or legitimate interests in operating the app you chose to use</td><td>Usually not applicable if no special-category data</td></tr>
+<tr><td>Optional Health Connect / Apple Health on-device use</td><td>Consent</td><td>Explicit consent (Art. 9(2)(a)) where health data is special-category data</td></tr>
+<tr><td>Optional free-text wellness notes / body areas stored locally</td><td>Consent (one-time explicit confirmation before the first save)</td><td>Explicit consent (Art. 9(2)(a)) where applicable</td></tr>
+<tr><td>Account sign-in and account administration</td><td>Contract</td><td>Not typically Art. 9</td></tr>
+<tr><td>Adult eligibility for closed-beta AI</td><td>Contract / eligibility condition for the AI beta feature</td><td>Birth year is personal data if you supply it</td></tr>
+<tr><td>Live AI Coach / Food AI for approved accounts</td><td><strong>Consent</strong> (separate in-app consents; AI is optional)</td><td>Explicit consent (Art. 9(2)(a)) where wellness context or chat content may be special-category data</td></tr>
+<tr><td>Security, fraud/abuse prevention, metering, and financial integrity of AI use</td><td>Legitimate interests (integrity, security, cost control), balanced against your rights</td><td>Generally not content-level health data</td></tr>
+<tr><td>Beta feedback you email to us</td><td>Consent and/or legitimate interests in improving the product</td><td>Avoid sending special-category or third-party personal content in screenshots</td></tr>
+<tr><td>Open Food Facts lookups you initiate</td><td>Contract and/or legitimate interests in providing food search</td><td>Not typically Art. 9</td></tr>
+</table>
+<h3>Consent withdrawal and reactivation</h3>
+<ul>
+<li><strong>AI Coach</strong> data sharing and <strong>Food AI</strong> photo analysis have <strong>independent</strong> consents. You can turn each off in Coach → Privacy and AI.</li>
+<li>Turning off stops <strong>new</strong> AI requests. It does <strong>not</strong> erase copies the provider may already hold (for example abuse-monitoring logs). Your local workouts, food log, and account stay on the device.</li>
+<li>Turning AI features back on requires <strong>fresh explicit consent</strong> (confirmation with disclosure).</li>
+<li>Optional AI nutrition aggregates and health-area sharing to Coach have separate switches.</li>
+<li><strong>Local sensitive health notes / body areas:</strong> withdraw consent in Profile → Health &amp; adaptations without automatically deleting notes you already saved; clear notes manually if you want them removed. Saving new notes or body areas after withdrawal requires consent again.</li>
+<li>Health Connect / Apple Health: disconnect in the app (and revoke OS permissions if needed).</li>
+</ul>
+</section>
+<section class="card" aria-labelledby="h-6">
+  <h2 id="h-6">6. Health platforms</h2>
+  <p>Connecting Health Connect or Apple Health is <strong>optional</strong> and uses system permissions. Data is read on the device after you agree.</p>
+<p><strong>Apple Health in this beta</strong> is limited to <strong>step reading</strong>. Workout import from Apple Health and writing workouts to Apple Health are not available.</p>
+<p>While cloud sync is off and Health→AI sharing is not implemented, we do <strong>not</strong> send Health Connect or Apple Health data to Gemini or to VictoryForm cloud storage.</p>
+</section>
+<section class="card" aria-labelledby="h-7">
+  <h2 id="h-7">7. Backup and encryption</h2>
+  <ul>
+<li>You can export and restore an encrypted <strong><code>.avena</code></strong> backup.</li>
+<li>Certain sensitive notes and some iOS Health imports are designed to stay out of new <code>.avena</code> files where the product documents that behaviour.</li>
+<li>Device or OS backups are outside our full control.</li>
+<li>Network calls to Open Food Facts, authentication, and Gemini use <strong>HTTPS</strong>.</li>
+</ul>
+</section>
+<section class="card" aria-labelledby="h-8">
+  <h2 id="h-8">8. Third parties</h2>
+  <h3>8.1 Open Food Facts</h3>
+<p>Food search and barcode lookup send requests to Open Food Facts hosts. Recipients may process technical data such as IP address and logs. Open Food Facts documents retention of visit-related logs for up to about <strong>three years</strong>. Database content is under <strong>ODbL</strong>; images under <strong>CC-BY-SA</strong>.</p>
+<h3>8.2 Hosting and authentication (Supabase)</h3>
+<p>Authentication, backend functions, and databases are provided via Supabase. Our production database is in the <strong>EU (Paris region)</strong>. An EU database region does <strong>not</strong> by itself mean that every related process (for example email delivery of one-time codes) stays inside the EEA.</p>
+<h3>8.3 Google Gemini (Paid API) — when live AI is available for your account</h3>
+<p>For approved accounts, AI Coach and Food AI use the <strong>Google Gemini API on a Paid path</strong> (billed Google Cloud project). Official terms include:</p>
+<ul>
+<li><a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a></li>
+<li><a href="https://ai.google.dev/gemini-api/docs/usage-policies">Abuse monitoring / usage policies</a></li>
+<li><a href="https://business.safety.google/processorterms/">Google Data Processing Addendum (processor terms)</a></li>
+</ul>
+<p><strong>Roles (Paid API content):</strong> VictoryForm is the <strong>controller</strong>. For Paid Services, Google states that it processes prompts and responses as a <strong>processor</strong> under its processor Data Processing Addendum, and that it does <strong>not</strong> use those prompts or responses to improve Google’s products. Google may log prompts, contextual information, and outputs for a limited time <strong>solely</strong> for detecting and preventing policy violations and related legal/regulatory needs. Google’s published abuse-monitoring documentation states retention of that logged data for <strong>fifty-five (55) days</strong>. Logged content may be stored or cached in countries where Google or its agents maintain facilities.</p>
+<p><strong>Other Google data</strong> (account/billing/usage operational data on Google’s side) may be processed under Google’s <strong>controller–controller</strong> terms and Google’s Privacy Policy.</p>
+<p><strong>Subprocessors:</strong> <a href="https://business.safety.google/subprocessors/">business.safety.google/subprocessors</a>. We rely on Google’s published list and processor terms.</p>
+<p>VictoryForm does <strong>not</strong> use unpaid Gemini quota for end-user AI in the EEA closed-beta design described here.</p>
+<h3>8.4 Email feedback</h3>
+<p>In-app feedback opens your mail app to victoryform.app@gmail.com. Prefer screenshots without personal or sensitive content.</p>
+<h3>8.5 Not used</h3>
+<p>We do not use advertising or analytics SDK partners in this closed beta.</p>
+</section>
+<section class="card" aria-labelledby="h-9">
+  <h2 id="h-9">9. International transfers</h2>
+  <p>Some processing may involve transfers outside the EEA (for example Google Gemini Paid API and abuse-monitoring storage; possible email-delivery paths; Open Food Facts / CDN). Transfer tools are those described in Google’s and Supabase’s published processor terms (for example adequacy frameworks and/or Standard Contractual Clauses as those documents provide). We do not invent signed contract dates beyond those publications.</p>
+</section>
+<section class="card" aria-labelledby="h-10">
+  <h2 id="h-10">10. Retention</h2>
+  <table>
+<tr><th>Data</th><th>Approved target</th><th>Currently enforced</th></tr>
+<tr><td>On-device workouts, food, prefs</td><td>Until you delete them, wipe in-app data, or uninstall</td><td>Same (on device)</td></tr>
+<tr><td>Sensitive notes / local Coach chat</td><td>Until you clear them, wipe, or uninstall</td><td>Same (on device)</td></tr>
+<tr><td>Health imports / step caches</td><td>Until disconnect, wipe, or you delete them</td><td>Same (on device)</td></tr>
+<tr><td><code>.avena</code> backups</td><td>Controlled by you outside the app</td><td>Same</td></tr>
+<tr><td>Auth account</td><td>Until account deletion completes</td><td>Same when deletion completes</td></tr>
+<tr><td>Adult eligibility</td><td>While the account exists / Auth lifecycle</td><td>Same</td></tr>
+<tr><td>Feedback emails you send us</td><td><strong>12 months</strong>, except documented ongoing support, dispute, or legal retention needs</td><td>Mailbox only; purge remains <strong>manual</strong></td></tr>
+<tr><td>AI metering / cost / allowance ledgers</td><td><strong>Rolling 24 months</strong> from the last related transaction; unresolved / uncertain holds kept until reconciled</td><td>Policy target + local dry-run review tooling; <strong>production purge not armed</strong></td></tr>
+<tr><td>Account-deletion operation records</td><td><strong>12 months after terminal status</strong></td><td>Policy target + local dry-run tooling; <strong>production purge not armed</strong></td></tr>
+<tr><td>Open Food Facts / CDN logs</td><td>Per Open Food Facts (and CDN) policies</td><td>External</td></tr>
+<tr><td>Google Gemini abuse-monitoring copies</td><td><strong>55 days</strong> per Google’s published policy</td><td>External — unchanged</td></tr>
+</table>
+<p>Local wipe and account deletion <strong>do not shorten</strong> Google’s published 55-day abuse-monitoring retention.</p>
+</section>
+<section class="card" aria-labelledby="h-11">
+  <h2 id="h-11">11. Account deletion</h2>
+  <p><strong>Backend (production):</strong> Hosted customer account deletion is <strong>enabled</strong>. When deletion completes through a supported path, your Auth identity and cascaded hosted account-linked rows are removed.</p>
+<p><strong>Apps (beta builds):</strong> In-app deletion depends on the <strong>client configuration of each beta build</strong> and may still need physical acceptance on your build. Until in-app delete is available, use the web request page or email us.</p>
+<p><strong>Web request page:</strong> https://victoryform-app.github.io/victoryform-privacy/delete-account.html</p>
+<p>When hosted deletion completes:</p>
+<ul>
+<li><strong>Local data on the device is intentionally kept</strong> so you can continue as a guest;</li>
+<li>Google’s abuse-monitoring copies and certain VictoryForm integrity/audit records are <strong>not</strong> fully erased by account deletion (see §10).</li>
+</ul>
+</section>
+<section class="card" aria-labelledby="h-12">
+  <h2 id="h-12">12. Your rights</h2>
+  <p>Subject to GDPR conditions and exceptions, you may have the right to access, rectification, erasure, restriction, portability (where based on consent or contract and carried out by automated means), objection to legitimate-interest processing, and withdrawal of consent. You may lodge a complaint with <strong>Datatilsynet</strong> (https://www.datatilsynet.no/).</p>
+<p>Contact: victoryform.app@gmail.com. For on-device data you can often edit, delete, or wipe directly in the app.</p>
+</section>
+<section class="card" aria-labelledby="h-13">
+  <h2 id="h-13">13. Children</h2>
+  <p>The closed beta is for <strong>adults (18+)</strong>. Do not use live AI features if you are under 18.</p>
+</section>
+<section class="card" aria-labelledby="h-14">
+  <h2 id="h-14">14. Changes</h2>
+  <p>We will post material changes at the public policy URL with an updated date.</p>
+</section>
+  
+    <footer class="page-footer">
+      <span><a href="https://victoryform.app/en.html">Home</a> · <a href="terms-en.html">Terms of use</a> · <a href="delete-account-en.html">Account deletion</a></span>
+      <span><a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a></span>
     </footer>
   </main>
 </body>

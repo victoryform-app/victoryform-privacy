@@ -5,25 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Request account deletion — VictoryForm</title>
   <meta name="description" content="How to request VictoryForm server account deletion without the app installed." />
-  <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#0c0c0c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/brand/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/fonts.css?v=a720" />
+  <link rel="stylesheet" href="vf-legal.css?v=a720" />
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand-link" href="https://victoryform.app/en.html">
+        <img src="assets/brand/logo-emblem.png" width="34" height="34" alt="" />
+        <span>VictoryForm</span>
+      </a>
+      <div class="nav-actions">
+        <nav class="lang-switch" aria-label="Language">
+          <a href="delete-account-nb.html" hreflang="nb">Norsk</a>
+          <a href="delete-account-en.html" hreflang="en" aria-current="page">English</a>
+        </nav>
+        <a class="btn btn-ghost" href="https://victoryform.app/en.html">Home</a>
+      </div>
+    </div>
+  </header>
   <main id="content" class="wrap">
-    <header>
-      <nav class="lang" aria-label="Language">
-        <a href="delete-account-nb.html" hreflang="nb">Norsk</a>
-        <a href="delete-account-en.html" aria-current="page" hreflang="en">English</a>
-      </nav>
-      <p class="brand">VictoryForm</p>
+    <header class="page-header">
+      <p class="eyebrow">Account</p>
       <h1>Request account deletion</h1>
-      <p class="meta">
-        Privacy policy:
-        <a href="en.html">Privacy policy (English)</a>
-      </p>
+      <p class="meta"><a href="en.html">Privacy policy</a> · <a href="terms-en.html">Terms of use</a></p>
     </header>
-
-    <section class="card" aria-labelledby="h-how">
+<section class="card" aria-labelledby="h-how">
       <h2 id="h-how">1. How to request deletion without the app</h2>
       <p>
         You do not need VictoryForm installed to request deletion of your
@@ -56,7 +67,7 @@
       <p>
         We do not treat an email address typed in a message as sufficient proof by itself.
         If sign-in and in-app deletion are available in your build, using that flow after
-        sign-in may be simpler. In-app account deletion is not promised as always available.
+        sign-in may be simpler. In-app account deletion is not promised as always available. Production hosted account deletion is <strong>enabled</strong>; whether in-app controls appear depends on your beta build.
       </p>
     </section>
 
@@ -115,10 +126,14 @@
       </p>
       <p class="note">
         We aim to acknowledge and follow up within a reasonable time
-        (aligned with store/privacy expectations, typically within 30 days —
-        final SLA set at publication).
+        (aligned with store/privacy expectations, typically within 30 days).
       </p>
     </section>
+  
+    <footer class="page-footer">
+      <span><a href="https://victoryform.app/en.html">Home</a> · <a href="en.html">Privacy policy</a> · <a href="terms-en.html">Terms of use</a></span>
+      <span><a href="mailto:victoryform.app@gmail.com">victoryform.app@gmail.com</a></span>
+    </footer>
   </main>
 </body>
 </html>
