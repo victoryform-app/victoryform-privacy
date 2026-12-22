@@ -55,8 +55,8 @@
 <tr><td>Local workouts, food diary, weight, encrypted <code>.avena</code> backup</td><td>Available</td></tr>
 <tr><td>Open Food Facts search / barcode / product images</td><td>Available (needs network)</td></tr>
 <tr><td>Cloud sync of workouts/food between devices via VictoryForm</td><td><strong>Off</strong></td></tr>
-<tr><td>Optional Google Health Connect (Android)</td><td>Available when you connect it</td></tr>
-<tr><td>Optional Apple Health (iOS)</td><td><strong>Step reading</strong> when you enable it; VictoryForm does <strong>not</strong> write workouts to Apple Health; workout import from Apple Health is <strong>not</strong> available</td></tr>
+<tr><td>Optional Google Health Connect (Android)</td><td>Available when you connect it (steps, manual workout import where enabled, and optional active energy &amp; post-workout heart rate in supported app versions)</td></tr>
+<tr><td>Optional Apple Health (iOS)</td><td><strong>Step reading</strong> when enabled, plus optional <strong>active energy</strong> and <strong>post-workout heart rate</strong> in supported app versions; VictoryForm does <strong>not</strong> write workouts to Apple Health; workout import from Apple Health is <strong>not</strong> available</td></tr>
 <tr><td>Sign-in (email one-time code)</td><td>Used when the beta build requires an account for AI or account features</td></tr>
 <tr><td>Live AI Coach and Food AI (Google Gemini)</td><td>Available <strong>only</strong> to a limited set of <strong>approved accounts</strong> (maximum <strong>25</strong>), after adult confirmation and consent; other testers keep ordinary local features <strong>without</strong> paid AI. Live AI may remain off until separately activated</td></tr>
 <tr><td>Beta feedback (More menu)</td><td>Available — message and optional screenshot via your email app</td></tr>
@@ -70,8 +70,8 @@
 <tr><th>Category</th><th>Examples</th><th>Typical storage</th></tr>
 <tr><td>Profile</td><td>Optional name, birth year, height, goals, units</td><td>On your device</td></tr>
 <tr><td>Training, weight, nutrition</td><td>Sessions, diary, recipes</td><td>On your device</td></tr>
-<tr><td>Health Connect (optional)</td><td>Confirmed workout imports; step totals when connected</td><td>On device; some Android imports may be included in <code>.avena</code> backups</td></tr>
-<tr><td>Apple Health (optional)</td><td>Step totals when step reading is enabled</td><td>On device / protected iOS storage; not uploaded to VictoryForm cloud while sync is off</td></tr>
+<tr><td>Health Connect (optional)</td><td>Confirmed workout imports; step totals; optional daily active energy and post-workout heart rate/active energy</td><td>On device (scoped per account; excluded from AI, analytics, cloud sync, and <code>.avena</code> backups)</td></tr>
+<tr><td>Apple Health (optional)</td><td>Step totals, optional daily active energy, and post-workout heart rate/active energy when enabled</td><td>On device / protected iOS storage (scoped per account); excluded from VictoryForm cloud, AI, analytics, and <code>.avena</code> backups</td></tr>
 <tr><td>Sensitive notes / body areas</td><td>Free-text wellness notes; optional body-area selections</td><td>On device after <strong>explicit local consent</strong> on first save; <strong>never sent to AI</strong></td></tr>
 <tr><td>Coach chat history</td><td>Conversation on device</td><td>On device; messages/context sent only when live AI runs with your consent</td></tr>
 <tr><td>Open Food Facts lookups</td><td>Search text, barcode, image URL requests</td><td>Sent to Open Food Facts; results may be saved locally if you add food</td></tr>
@@ -111,9 +111,14 @@
 </section>
 <section class="card" aria-labelledby="h-6">
   <h2 id="h-6">6. Health platforms</h2>
-  <p>Connecting Health Connect or Apple Health is <strong>optional</strong> and uses system permissions. Data is read on the device after you agree.</p>
-<p><strong>Apple Health in this beta</strong> is limited to <strong>step reading</strong>. Workout import from Apple Health and writing workouts to Apple Health are not available.</p>
-<p>While cloud sync is off and Health→AI sharing is not implemented, we do <strong>not</strong> send Health Connect or Apple Health data to Gemini or to VictoryForm cloud storage.</p>
+  <p>Connecting Health Connect or Apple Health is <strong>optional</strong> and uses separate in-app consents and OS permissions. In supported app versions, both platforms support optional reading of daily <strong>active energy</strong> and <strong>post-workout heart rate &amp; active energy</strong> for completed workout intervals. <strong>Apple Health</strong> does not import workouts or write workouts back.</p>
+  <ul>
+    <li><strong>Delayed synchronization:</strong> Watch and health-platform sync may be delayed; post-workout readings are labeled as measured during the workout time window (never presented as live) and can be refreshed manually after sync.</li>
+    <li><strong>On-device storage &amp; account isolation:</strong> Readings are stored only locally on your device, scoped per account (or local guest), and excluded from <code>.avena</code> backup exports.</li>
+    <li><strong>No automatic nutrition changes:</strong> Active energy never alters your calorie or macro targets automatically.</li>
+    <li><strong>No AI, analytics, or cloud transmission:</strong> Steps, active energy, and heart rate are never sent to Google Gemini (AI Coach or Food AI), analytics SDKs, or VictoryForm cloud storage.</li>
+    <li><strong>Permission revocation:</strong> You can disconnect in the app or revoke permissions in Apple Health or Health Connect settings at any time; declining heart rate or active energy never affects existing steps access.</li>
+  </ul>
 </section>
 <section class="card" aria-labelledby="h-7">
   <h2 id="h-7">7. Backup and encryption</h2>

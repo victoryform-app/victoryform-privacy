@@ -55,8 +55,8 @@
 <tr><td>Lokal trening, matdagbok, vekt, kryptert <code>.avena</code>-sikkerhetskopi</td><td>Tilgjengelig</td></tr>
 <tr><td>Open Food Facts-søk / strekkode / produktbilder</td><td>Tilgjengelig (krever nett)</td></tr>
 <tr><td>Sky-synk av trening/mat mellom enheter via VictoryForm</td><td><strong>Av</strong></td></tr>
-<tr><td>Valgfri Google Health Connect (Android)</td><td>Tilgjengelig når du kobler til</td></tr>
-<tr><td>Valgfri Apple Health (iOS)</td><td><strong>Steglesing</strong> når du aktiverer det; VictoryForm skriver <strong>ikke</strong> økter til Apple Health; import av økter er <strong>ikke</strong> tilgjengelig</td></tr>
+<tr><td>Valgfri Google Health Connect (Android)</td><td>Tilgjengelig når du kobler til (steg, manuell øktimport der aktivert, samt valgfri aktiv energi og puls etter økt i støttede appversjoner)</td></tr>
+<tr><td>Valgfri Apple Health (iOS)</td><td><strong>Steglesing</strong> når du aktiverer det, samt valgfri <strong>aktiv energi</strong> og <strong>puls etter treningsøkter</strong> i støttede appversjoner; VictoryForm skriver <strong>ikke</strong> økter til Apple Health; import av økter er <strong>ikke</strong> tilgjengelig</td></tr>
 <tr><td>Innlogging (e-post engangskode)</td><td>Brukes når betaversjonen krever konto for AI eller kontofunksjoner</td></tr>
 <tr><td>Live AI Coach og Food AI (Google Gemini)</td><td>Kun for et begrenset sett <strong>godkjente kontoer</strong> (maksimum <strong>25</strong>), etter voksenbekreftelse og samtykke; andre testere beholder vanlige lokale funksjoner <strong>uten</strong> betalt AI. Live AI kan være av til separat aktivering</td></tr>
 <tr><td>Betatilbakemelding (Mer-menyen)</td><td>Tilgjengelig — melding og valgfritt skjermbilde via e-postappen</td></tr>
@@ -70,8 +70,8 @@
 <tr><th>Kategori</th><th>Eksempler</th><th>Typisk lagring</th></tr>
 <tr><td>Profil</td><td>Valgfritt navn, fødselsår, høyde, mål, enheter</td><td>På enheten</td></tr>
 <tr><td>Trening, vekt, ernæring</td><td>Økter, dagbok, oppskrifter</td><td>På enheten</td></tr>
-<tr><td>Health Connect (valgfritt)</td><td>Bekreftede øktimporter; stegtotaler</td><td>På enheten</td></tr>
-<tr><td>Apple Health (valgfritt)</td><td>Stegtotaler når steglesing er aktivert</td><td>På enheten; lastes ikke opp til VictoryForm-sky mens synk er av</td></tr>
+<tr><td>Health Connect (valgfritt)</td><td>Bekreftede øktimporter; stegtotaler; valgfri daglig aktiv energi og puls/aktiv energi i øktens tidsrom</td><td>På enheten (isolert per konto; ikke til AI, analyse eller sky)</td></tr>
+<tr><td>Apple Health (valgfritt)</td><td>Stegtotaler, valgfri daglig aktiv energi og puls/aktiv energi i øktens tidsrom når aktivert</td><td>På enheten (isolert per konto); lastes ikke opp til VictoryForm-sky mens synk er av</td></tr>
 <tr><td>Sensitive notater / kroppsområder</td><td>Fritekstnotater; valgfrie kroppsområder</td><td>På enheten etter <strong>uttrykkelig lokalt samtykke</strong> ved første lagring; <strong>sendes aldri til AI</strong></td></tr>
 <tr><td>Coach-chat</td><td>Samtale på enheten</td><td>På enheten; meldinger/kontekst sendes kun når live AI kjører med ditt samtykke</td></tr>
 <tr><td>Open Food Facts</td><td>Søk, strekkode, bilde-URL</td><td>Sendes til Open Food Facts</td></tr>
@@ -107,7 +107,14 @@
 </section>
 <section class="card" aria-labelledby="h-6">
   <h2 id="h-6">6. Helseplattformer</h2>
-  <p>Kobling er <strong>valgfri</strong>. <strong>Apple Health i denne betaen</strong> er begrenset til <strong>steglesing</strong>. Mens sky-synk er av og Helse→AI ikke er implementert, sender vi <strong>ikke</strong> Health Connect- eller Apple Health-data til Gemini eller VictoryForm-skylagring.</p>
+  <p>Kobling er <strong>valgfri</strong> og bruker egne, separate samtykker i appen og systemtillatelser på enheten. I støttede appversjoner kan både <strong>Apple Health</strong> og <strong>Health Connect</strong> lese daglig <strong>aktiv energi</strong> samt <strong>puls og aktiv energi i treningsøktens tidsrom</strong>. <strong>Apple Health</strong> skriver ikke økter tilbake og importerer ikke treningsøkter.</p>
+  <ul>
+    <li><strong>Forsinket synkronisering:</strong> Målinger fra klokke eller helseplattform kan være forsinket, merkes som målt i øktens tidsrom (ikke sanntid) og kan oppdateres manuelt etter synkronisering.</li>
+    <li><strong>Lokal lagring og kontoskilje:</strong> Målingene lagres kun lokalt på enheten knyttet til aktiv konto (eller lokal gjest) og inngår <strong>ikke</strong> i <code>.avena</code>-sikkerhetskopier.</li>
+    <li><strong>Ingen ernæringsendring:</strong> Aktiv energi endrer <strong>ikke</strong> kalorimål eller makromål automatisk.</li>
+    <li><strong>Ingen deling til AI, analyse eller sky:</strong> Steg, aktiv energi og puls sendes aldri til Google Gemini (AI Coach eller Food AI), analyse-SDK-er eller VictoryForm-skylagring.</li>
+    <li><strong>Tilbaketrekking:</strong> Du kan når som helst koble fra i appen eller trekke tilbake tillatelser i Apple Health- eller Health Connect-innstillingene; å avslå puls eller aktiv energi påvirker ikke eksisterende stegtilgang.</li>
+  </ul>
 </section>
 <section class="card" aria-labelledby="h-7">
   <h2 id="h-7">7. Sikkerhetskopi og kryptering</h2>
