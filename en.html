@@ -32,7 +32,7 @@
     <header class="page-header">
       <p class="eyebrow">Privacy</p>
       <h1>Privacy policy</h1>
-      <p class="meta">Last updated: 9 December 2026</p>
+      <p class="meta">Last updated: 24 December 2026</p>
       <p class="meta">This policy describes how VictoryForm (“we”, “us”) processes personal data when you use the VictoryForm mobile apps (Android and iOS), including a closed beta with invited testers.</p>
       <p class="meta">We do not claim certified GDPR compliance. Legal bases below are those adopted for this limited closed beta and match how the product requests consent where relevant.</p>
       <p class="meta">Related pages: <a href="terms-en.html">Terms of use</a> · <a href="delete-account-en.html">Request account deletion</a></p>
@@ -56,7 +56,8 @@
 <tr><td>Open Food Facts search / barcode / product images</td><td>Available (needs network)</td></tr>
 <tr><td>Cloud sync of workouts/food between devices via VictoryForm</td><td><strong>Off</strong></td></tr>
 <tr><td>Optional Google Health Connect (Android)</td><td>Available when you connect it (steps, manual workout import where enabled, and optional active energy &amp; post-workout heart rate in supported app versions)</td></tr>
-<tr><td>Optional Apple Health (iOS)</td><td><strong>Step reading</strong> when enabled, plus optional <strong>active energy</strong> and <strong>post-workout heart rate</strong> in supported app versions; VictoryForm does <strong>not</strong> write workouts to Apple Health; workout import from Apple Health is <strong>not</strong> available</td></tr>
+<tr><td>Optional Apple Health (iOS)</td><td><strong>Step reading</strong> when enabled, plus optional <strong>active energy</strong> and <strong>post-workout heart rate</strong> in supported app versions; VictoryForm does <strong>not</strong> write or save workouts to Apple Health; workout import from Apple Health is <strong>not</strong> available</td></tr>
+<tr><td>Live Watch Companion Measurements (Apple Watch &amp; Wear OS)</td><td><strong>Off</strong> for general public users by default; available <strong>only</strong> to accounts granted controlled beta access (bounded active workout sessions; temporary Apple Watch sessions discarded without saving workouts to Apple Health; Wear OS measures live heart rate only)</td></tr>
 <tr><td>Sign-in (email one-time code)</td><td>Used when the beta build requires an account for AI or account features</td></tr>
 <tr><td>Live AI Coach and Food AI (Google Gemini)</td><td>Available <strong>only</strong> to a limited set of <strong>approved accounts</strong> (maximum <strong>25</strong>), after adult confirmation and consent; other testers keep ordinary local features <strong>without</strong> paid AI. Live AI may remain off until separately activated</td></tr>
 <tr><td>Beta feedback (More menu)</td><td>Available — message and optional screenshot via your email app</td></tr>
@@ -71,7 +72,8 @@
 <tr><td>Profile</td><td>Optional name, birth year, height, goals, units</td><td>On your device</td></tr>
 <tr><td>Training, weight, nutrition</td><td>Sessions, diary, recipes</td><td>On your device</td></tr>
 <tr><td>Health Connect (optional)</td><td>Confirmed workout imports; step totals; optional daily active energy and post-workout heart rate/active energy</td><td>On device (scoped per account; excluded from AI, analytics, cloud sync, and <code>.avena</code> backups)</td></tr>
-<tr><td>Apple Health (optional)</td><td>Step totals, optional daily active energy, and post-workout heart rate/active energy when enabled</td><td>On device / protected iOS storage (scoped per account); excluded from VictoryForm cloud, AI, analytics, and <code>.avena</code> backups</td></tr>
+<tr><td>Apple Health (optional)</td><td>Step totals, optional daily active energy, and post-workout heart rate/active energy when enabled</td><td>On device / protected iOS storage (scoped per account); excluded from VictoryForm cloud synchronization regardless of whether cloud sync is enabled, AI, analytics, and <code>.avena</code> backups</td></tr>
+<tr><td>Live Companion Watch (optional, controlled beta — Apple Watch &amp; Wear OS)</td><td>Live heart rate (and on Apple Watch active energy) during active workouts; temporary session identifiers, monotonic session tokens, command identifiers, timestamps, device model or label, and status/control messages</td><td>Post-workout summaries (average/peak heart rate, Apple Watch active kcal) and link status stored locally per account, separate from synced workout logs; excluded from VictoryForm cloud synchronization regardless of whether cloud sync is enabled, <code>.avena</code> backups, Gemini, AI Coach, and analytics SDKs</td></tr>
 <tr><td>Sensitive notes / body areas</td><td>Free-text wellness notes; optional body-area selections</td><td>On device after <strong>explicit local consent</strong> on first save; <strong>never sent to AI</strong></td></tr>
 <tr><td>Coach chat history</td><td>Conversation on device</td><td>On device; messages/context sent only when live AI runs with your consent</td></tr>
 <tr><td>Open Food Facts lookups</td><td>Search text, barcode, image URL requests</td><td>Sent to Open Food Facts; results may be saved locally if you add food</td></tr>
@@ -83,7 +85,7 @@
 <tr><td>Beta feedback</td><td>Category, text, optional screenshot, basic app/device info</td><td>Sent by you via your mail app to victoryform.app@gmail.com</td></tr>
 <tr><td>Backups you export</td><td>Encrypted <code>.avena</code> file</td><td>Under your control outside the app</td></tr>
 </table>
-<p>We do <strong>not</strong> currently offer: automatic historical health backfill; continuous background health reading; sending imported Health Connect or Apple Health data to Gemini; or cloud sync of your fitness history.</p>
+<p>We do <strong>not</strong> offer: automatic historical health backfill; continuous background health reading outside an active workout you start; sending Health Connect, Apple Health, or companion watch telemetry to Gemini; or cloud sync of your fitness or wearable data.</p>
 </section>
 <section class="card" aria-labelledby="h-5">
   <h2 id="h-5">5. Purposes and legal bases (GDPR)</h2>
@@ -106,12 +108,12 @@
 <li>Turning AI features back on requires <strong>fresh explicit consent</strong> (confirmation with disclosure).</li>
 <li>Optional AI nutrition aggregates and health-area sharing to Coach have separate switches.</li>
 <li><strong>Local sensitive health notes / body areas:</strong> withdraw consent in Profile → Health &amp; adaptations without automatically deleting notes you already saved; clear notes manually if you want them removed. Saving new notes or body areas after withdrawal requires consent again.</li>
-<li>Health Connect / Apple Health: disconnect in the app (and revoke OS permissions if needed).</li>
+<li>Health Connect / Apple Health / Companion Watch: disconnect in the app, stop live watch measurement on your phone or watch, and revoke OS Health or body-sensor permissions on your phone or watch.</li>
 </ul>
 </section>
 <section class="card" aria-labelledby="h-6">
-  <h2 id="h-6">6. Health platforms</h2>
-  <p>Connecting Health Connect or Apple Health is <strong>optional</strong> and uses separate in-app consents and OS permissions. In supported app versions, both platforms support optional reading of daily <strong>active energy</strong> and <strong>post-workout heart rate &amp; active energy</strong> for completed workout intervals. <strong>Apple Health</strong> does not import workouts or write workouts back.</p>
+  <h2 id="h-6">6. Health platforms and live companion watches</h2>
+  <p>Connecting Health Connect, Apple Health, or a companion watch is <strong>optional</strong> and uses separate in-app consents and OS permissions. In supported app versions, both platforms support optional reading of daily <strong>active energy</strong> and <strong>post-workout heart rate &amp; active energy</strong> for completed workout intervals. <strong>Apple Health</strong> does not import workouts or write workouts back.</p>
   <ul>
     <li><strong>Delayed synchronization:</strong> Watch and health-platform sync may be delayed; post-workout readings are labeled as measured during the workout time window (never presented as live) and can be refreshed manually after sync.</li>
     <li><strong>On-device storage &amp; account isolation:</strong> Readings are stored only locally on your device, scoped per account (or local guest), and excluded from <code>.avena</code> backup exports.</li>
@@ -119,6 +121,9 @@
     <li><strong>No AI, analytics, or cloud transmission:</strong> Steps, active energy, and heart rate are never sent to Google Gemini (AI Coach or Food AI), analytics SDKs, or VictoryForm cloud storage.</li>
     <li><strong>Permission revocation:</strong> You can disconnect in the app or revoke permissions in Apple Health or Health Connect settings at any time; declining heart rate or active energy never affects existing steps access.</li>
   </ul>
+  <p><strong>Live Apple Watch measurements (controlled beta only):</strong> Off by default for general users and available only to accounts granted controlled beta access. During an active workout, VictoryForm on Apple Watch reads live heart rate and active energy and exchanges messages with your paired iPhone via Apple WatchConnectivity and HealthKit workout mirroring (which may use Bluetooth, Wi-Fi, or Apple-managed delivery). watchOS requires temporary workout-session authorization (<code>HKWorkoutSession</code>) while sensors run; VictoryForm ends and discards that temporary watch workout without saving workouts to Apple Health when measurement stops normally, completes, expires, or when VictoryForm detects revocation, disconnection, interruption, or session recovery (if the app is terminated, suspended, or loses contact before detection, cleanup happens when state is next detected or upon session expiry).</p>
+  <p><strong>Live Wear OS measurements (controlled beta only):</strong> Off by default for general users and available only to accounts granted controlled beta access. During an active workout, the Wear OS companion reads live <strong>heart rate only</strong> (never calories or GPS) and communicates through Google Play Services Wearable Data Layer. VictoryForm checks nearby-device status on both watch and phone to reject cloud-relayed connections; however, nearby reporting and underlying radio or relay transport are managed by Google Play Services, so VictoryForm cannot guarantee exclusively local transport or absolute prevention of platform-managed relay. The watch retains only brief temporary session identifiers, session tokens, timestamps, pause state, and manual-stop state for crash recovery (never heart rate, user IDs, or credentials).</p>
+  <p><strong>Minimal watch payloads, access checks, and exclusions:</strong> Watch-to-phone and phone-to-watch messages carry only temporary session identifiers, monotonic session tokens, command identifiers, timestamps, device model/label, live heart rate (plus active energy on Apple Watch), and status or control messages — never account IDs, emails, login credentials, or workout titles. Post-workout summaries and connection status stay locally per account, separate from synced workout logs, and are excluded from VictoryForm cloud synchronization regardless of whether cloud sync is enabled, as well as from encrypted <code>.avena</code> backups, AI Coach, Gemini, and third-party analytics or crash SDKs (Wear OS may write minimal non-PII local transport status logs). Feature-access checks (<code>ai-entitlement</code>) send only your account authorization and workout session ID for time-limited access (never heart rate, calories, steps, or workout records). If the phone goes offline during an already-authorized workout, time-limited access remains valid until connectivity returns or its time limit expires (up to 90 minutes, 2-hour native cap); actual sensor measurement still depends on battery, OS background scheduling, and hardware. Operating-system backups (Apple iCloud/Finder or Google backup) and OS crash logs are managed by Apple or Google outside VictoryForm’s control.</p>
 </section>
 <section class="card" aria-labelledby="h-7">
   <h2 id="h-7">7. Backup and encryption</h2>
